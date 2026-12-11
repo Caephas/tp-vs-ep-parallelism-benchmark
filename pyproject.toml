@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tp-vs-ep-parallelism-benchmark"
+version = "0.1.0"
+description = "Empirical & Roofline decision framework for Tensor Parallelism (TP), Pipeline Parallelism (PP), and Expert Parallelism (EP) across PCIe, NVLink, and InfiniBand."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.27.0",
+    "numpy>=1.26.0",
+    "matplotlib>=3.8.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["sim*", "harness*"]

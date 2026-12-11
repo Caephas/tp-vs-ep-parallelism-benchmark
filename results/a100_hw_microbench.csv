@@ -1,0 +1,2 @@
+gpu_name,compute_capability,vram_gb,measured_hbm_bw_gb_s,measured_bf16_tflops
+NVIDIA A100-SXM4-40GB,sm_80,39.49,1380.0,277.0
